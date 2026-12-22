@@ -9,7 +9,7 @@
 - 🌱 I’m always learning
 - 💞️ I’m looking to collaborate
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: Injecting iodine into an axolotl will cause it to metamporhose
+- ⚡ Fun fact: Injecting iodine into an axolotl will cause it to metamorphose
 
 <!---
 LukeFraenza-ECAP/LukeFraenza-ECAP is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
